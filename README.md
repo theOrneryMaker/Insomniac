@@ -6,7 +6,7 @@ Keeps a Windows PC from going to sleep while programs you choose are open. When 
 
 - Pick programs from a checklist; uncheck one to pause it without removing it
 - Starts automatically at sign-in and runs hidden in the background
-- Shows at a glance whether the PC is being kept awake, and by what
+- Shows a tray icon by the clock only while it's keeping the PC awake; hover to see which program, double-click to open settings
 - Lets you set the normal idle-sleep timer from the same window
 - Plain PowerShell scripts, with no compiled code, nothing hidden and no admin rights needed
 
