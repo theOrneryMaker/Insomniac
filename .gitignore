@@ -1,3 +1,7 @@
 *.zip
 apps.json
+settings.json
 status.txt
+pause.txt
+watcher.log*
+tray-promoted.flag
