@@ -1,5 +1,5 @@
 ﻿# Insomniac - choose which programs keep the PC awake while they're open.
-$AppVersion = '1.4.0'
+$AppVersion = '1.2.0'
 Add-Type -AssemblyName System.Windows.Forms, System.Drawing
 Add-Type -Name D -Namespace W -MemberDefinition @'
 [DllImport("user32.dll")] public static extern bool SetProcessDPIAware();
